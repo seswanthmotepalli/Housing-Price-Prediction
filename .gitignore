@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+house_price_model.pkl
